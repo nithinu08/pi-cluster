@@ -12,7 +12,7 @@ spec:
         spec:
           containers:
             - name: renovate
-              image: renovate/renovate:latest@sha256:a1ea1f30a26c3d3ae6fdfcaa1698d715a7c6edb11a20da25f72b29ad39475979
+              image: renovate/renovate:latest@sha256:25f472b0b54bd2600f657e856ad78b792894e4e6c5f91511996caa64301a45c8
               args:
                 - nithinu08/pi-cluster
 
